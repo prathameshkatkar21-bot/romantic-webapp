@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Virtual Bouquet</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff0f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem;
+        }
+        h1 {
+            color: #b22234;
+        }
+        .flower-selection {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .flower {
+            width: 80px;
+            height: 80px;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 10px;
+            transition: border-color 0.3s ease;
+        }
+        .flower:hover {
+            border-color: #b22234;
+        }
+        .bouquet {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            max-width: 400px;
+            min-height: 100px;
+            border: 2px dashed #b22234;
+            padding: 1rem;
+            border-radius: 10px;
+            background: #fff;
+        }
+        .bouquet img {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+        }
+        .btn-clear {
+            margin-top: 1rem;
+            background-color: #b22234;
+            color: white;
+            border: none;
+            padding: 0.5rem 1.5rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn-clear:hover {
+            background-color: #7a121f;
+        }
+    </style>
+</head>
+<body>
+    <h1>Create Your Virtual Bouquet</h1>
+    <div class="flower-selection">
+        <img src="images/rose.png" alt="Rose" class="flower" data-flower="rose" />
+        <img src="images/tulip.png" alt="Tulip" class="flower" data-flower="tulip" />
+        <img src="images/sunflower.png" alt="Sunflower" class="flower" data-flower="sunflower" />
+        <img src="images/daisy.png" alt="Daisy" class="flower" data-flower="daisy" />
+    </div>
+    <div class="bouquet" id="bouquet"></div>
+    <button class="btn-clear" id="clearBouquet">Clear Bouquet</button>
+
+    <script>
+        const flowers = document.querySelectorAll('.flower');
+        const bouquet = document.getElementById('bouquet');
+        const clearBtn = document.getElementById('clearBouquet');
+
+        flowers.forEach(flower => {
+            flower.addEventListener('click', () => {
+                const src = flower.src;
+                const alt = flower.alt;
+                const img = document.createElement('img');
+                img.src = src;
+                img.alt = alt;
+                bouquet.appendChild(img);
+            });
+        });
+
+        clearBtn.addEventListener('click', () => {
+            bouquet.innerHTML = '';
+        });
+    </script>
+</body>
+</html>

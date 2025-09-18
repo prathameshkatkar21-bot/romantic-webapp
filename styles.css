@@ -1,0 +1,87 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('./images/background.jpg.jpeg') repeat-y center center fixed;
+    background-size: cover;
+    color: #4a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation: moveUp 15s linear infinite;
+}
+
+@keyframes moveUp {
+    0% {
+        background-position: center bottom;
+    }
+    100% {
+        background-position: center top;
+    }
+}
+
+.landing-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    max-width: 400px;
+}
+
+.landing-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.landing-container p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.heart {
+    font-size: 4rem;
+    color: #e63946;
+    margin-bottom: 2rem;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #b22234;
+}
+
+.timeline-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.timeline-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.timeline-container p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}

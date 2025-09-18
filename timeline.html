@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Our Timeline</title>
+        <link rel="stylesheet" href="styles.css" />
+        <script src="timeline.js" defer></script>
+    </head>
+    <body>
+        <div class="timeline-container">
+            <h1>Our Timeline</h1>
+            <div class="years-container">
+                <!-- Years 2015 to 2025 -->
+                <button class="year">2015</button>
+                <button class="year">2016</button>
+                <button class="year">2017</button>
+                <button class="year">2018</button>
+                <button class="year">2019</button>
+                <button class="year">2020</button>
+                <button class="year">2021</button>
+                <button class="year">2022</button>
+                <button class="year">2023</button>
+                <button class="year">2024</button>
+                <button class="year">2025</button>
+            </div>
+            <div id="dates-container" class="dates-container">
+                <p>Select a year to see important dates.</p>
+            </div>
+
+            <div id="popup" class="popup" style="display:none;">
+                <div class="popup-content">
+                    <span id="popup-close" class="popup-close">&times;</span>
+                    <p id="popup-content"></p>
+                </div>
+            </div>
+
+            <div id="video-note" class="video-note" style="display:none;">
+                <video id="video" width="320" height="240" controls>
+                    <source src="" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+                <button id="video-close" class="btn">Close Video</button>
+            </div>
+
+            <a href="index.html" class="btn">Back to Landing Page</a>
+            <a href="memory-game.html" class="btn" style="position: absolute; top: 20px; right: 20px;">Memory Game</a>
+        </div>
+    </body>
+</html>
